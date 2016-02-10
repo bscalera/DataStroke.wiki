@@ -1,4 +1,4 @@
-Welcome to the DataStroke wiki!
+[Black boxes](black boxes)Welcome to the DataStroke wiki!
 Table of Contents
 1. Introduction
 
