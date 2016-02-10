@@ -1,4 +1,4 @@
-[Black boxes](black boxes)Welcome to the DataStroke wiki!
+Welcome to the DataStroke wiki!
 Table of Contents
 1. Introduction
 
@@ -8,5 +8,4 @@ Every widget starts with a formula that describes the characteristics of a the p
 Each formula may in turn be composed of many calculations that describe how to fulfill one item of the formula.
 
 Each of these calculations is in turn made by several building blocks, black boxes, transport and I/O, all tied into a sequence that results in the creation of new data from another location in the database, or receives data from I/O or another source.
-
-Blackboxes are part of the calculations that go into a component of the overall formula, they have an input and an outout and are programmed using a scripting language.
+[Black boxes](/Black-Boxes) are part of the calculations that go into a component of the overall formula, they have an input and an outout and are programmed using a scripting language.
