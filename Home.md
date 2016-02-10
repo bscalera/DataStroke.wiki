@@ -1,7 +1,7 @@
 Welcome to the DataStroke wiki!
 Table of Contents
-1 Introduction
-2 Dealing with imprecision, technique, fixing things and managing the growth of the data and widgets.
+1. Introduction
+2. Dealing with imprecision, technique, fixing things and managing the growth of the data and widgets.
 
 
 Introduction
