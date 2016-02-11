@@ -6,6 +6,8 @@ Table of Contents
 
 Introduction
 
+Probably fits most closely in the programming or scripting audience because even though it is more a tool than a compiler, the skill level of the people who can use this easily might be at the programmer level. This doesn't mean an extremely talented programmer, just someone with a bit higher skill than the usual ordinary user. This is an app for the 21st century as basic programming skills is becoming a programming the 21st century literacy and making its way into High School curriculum's nationwide.
+
 Every widget starts with a formula that describes the characteristics of a the problem the formula solves. It can be anything that can be described and is reasonably manageable in its intricacy.
 
 Each formula may in turn be composed of many calculations that describe how to fulfill one item of the formula.
