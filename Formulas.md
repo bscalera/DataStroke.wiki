@@ -1,0 +1,3 @@
+Formulas (or alternatively something else in my notes) are the simple functions that take in a set of data, A, and output a set of data, B.
+
+These are restricted functions that cannot do every thing a programming language is designed to. This limitation is by design. These formulas may in turn refer to black boxes which are simple pieces of code that function similarly to a black box but are designed to be a building block of a formula.
