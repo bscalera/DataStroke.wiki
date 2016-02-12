@@ -1,0 +1,5 @@
+Widgets are a confluence of a layer for perception and a layer for interaction, and an asynchronous feature.
+
+Particularly you may have data collected prior that can be converted to the type that the app views. All the data you view is part of the widget's perspective (or perspectives if that feature is adopted). A perspective includes two types of data. That which is sourced explicitly to be viewed in the perspective and data that must be converted from one form to another to fit the perspective and either comes from an I/O device with the intention of being converted or comes from a common data source used by other widgets. In any case, if the data cannot be used without conversion the data must first be created by taking an input of the source data and outputing the new creation in a new location.
+
+A location is a way of providing metadata about an object to allow it to be retrieved and ordered in a perspective efficiently.
