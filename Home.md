@@ -11,7 +11,7 @@ Probably fits most closely in the programming or scripting audience because even
 
 Every [widget](./widgets) starts with a formula that describes the characteristics of a the problem the formula solves. It can be anything that can be described and is reasonably manageable in its intricacy.
 
-Each formula may in turn be composed of many calculations that describe how to fulfill one item of the formula.
+Each [formula](./Formulas) may in turn be composed of many calculations that describe how to fulfill one item of the formula.
 
 Each of these calculations is in turn made by several building blocks, black boxes, transport and I/O, all tied into a sequence that results in the creation of new data from another location in the database, or receives data from I/O or another source.
 
