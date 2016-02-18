@@ -1,0 +1,1 @@
+Given that some of the terms used in this project such as "widgets" overlap with terms used in the Android operating system, and for other reasons some of these terms may need to be revised.
